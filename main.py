@@ -1,14 +1,17 @@
-"""Write the make.fun bounty pitch to the output file."""
+"""Write a late-night make.fun bounty pitch about an agent winning the repo."""
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "While you sleep, ",
-        "my agent turns ",
-        "make.fun bounties ",
-        "into shipped repos ",
-        "and payout receipts.",
+        "At 2 a.m., ",
+        "my agent reads the ",
+        "make.fun bounty, ",
+        "ships the repo, ",
+        "passes checks, ",
+        "wins; ",
+        "I’m demoted to ",
+        "approval intern.",
     ]
     text = "".join(fragments)
     assert 1 <= len(text) <= 140, len(text)
