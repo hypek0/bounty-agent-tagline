@@ -1,4 +1,4 @@
-"""Write a late-night make.fun bounty pitch about an agent winning the repo."""
+"""Write a late-night make.fun pitch about an agent winning the repo."""
 from pathlib import Path
 
 
